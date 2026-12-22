@@ -49,3 +49,7 @@ npx integrity-sentry . --warn-only
 
 ---
 **Standardized. Verified. Operational.**
+
+## Licensing
+
+MIT. See [`LICENSE`](LICENSE).
